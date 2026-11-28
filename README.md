@@ -16,7 +16,9 @@ A client mod for SPT 4.1.6 that remembers the sort column and direction in **Cha
 
 ### Fika headless hosts
 
-Install the mod in each participating player's game folder using the steps above. You can skip installation on both the dedicated headless client and the SPT backend. If you play and run a separate headless instance on the same PC, extract the ZIP only into the copy you launch to play.
+**Only the player client needs the mod.** Each player who wants remembered sorting installs it in their own game folder. The dedicated Fika headless host and the SPT backend require no installation. Installing the mod only on the headless host has no effect on players' Tasks menus.
+
+If you play and run a separate headless instance on the same PC, extract the ZIP only into the copy you launch to play.
 
 If your setup shares a single game folder, install the ZIP there once. The plugin skips initialization when Unity starts in batch mode. For more about plugin placement, see [Project Fika's headless mod guide](https://wiki.project-fika.com/faqandguides/headless-client-faq-and-common-issues/guidance-on-which-mods-should-be-used-on-the-headless-client).
 
