@@ -8,7 +8,17 @@ A client mod for SPT 4.1.6 that remembers the sort column and direction in **Cha
 2. Close the game and extract the ZIP into the SPT folder containing `EscapeFromTarkov.exe`. Allow it to replace the plugin DLL when updating.
 3. Launch SPT and select a column in **Character → Tasks**.
 
-For Fika, install the mod on each player's client that wants this behavior. The sort preference is local to that installation. A dedicated server or headless host requires no setup.
+### Fika players and co-op hosts
+
+1. On each PC where someone wants remembered sorting, close the game and open the SPT folder that player uses to launch Tarkov. If you host raids while playing, use your own game folder too.
+2. Extract the release ZIP into that folder. Check that the DLL is at `BepInEx/plugins/RememberQuestSort/RememberQuestSort.dll`, directly under the game's existing `BepInEx` folder.
+3. Launch the game, open **Character → Tasks**, and click **Location**. Switch to another tab and reopen **Tasks**. The Location header should show the same arrow and the list should keep its order. Each player can choose a different sort.
+
+### Fika headless hosts
+
+Install the mod in each participating player's game folder using the steps above. You can skip installation on both the dedicated headless client and the SPT backend. If you play and run a separate headless instance on the same PC, extract the ZIP only into the copy you launch to play.
+
+If your setup shares a single game folder, install the ZIP there once. The plugin skips initialization when Unity starts in batch mode. For more about plugin placement, see [Project Fika's headless mod guide](https://wiki.project-fika.com/faqandguides/headless-client-faq-and-common-issues/guidance-on-which-mods-should-be-used-on-the-headless-client).
 
 ## Reset the preference
 
