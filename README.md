@@ -1,5 +1,8 @@
 # Remember Quest Sort
 
+> **AI development disclaimer**
+> AI tools assisted in the development of this mod. Live testing in solo SPT and Fika is still pending.
+
 A client mod for SPT 4.1.6 that remembers the sort column and direction in **Character → Tasks**. For example, select **Location**, click it again to reverse the order, and the same order returns when you reopen Tasks or restart the game.
 
 ## Install or update
